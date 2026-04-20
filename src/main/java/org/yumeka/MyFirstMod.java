@@ -4,8 +4,10 @@ import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.yumeka.item.ModItemGroups;
+import org.yumeka.item.ModItems;
 
-public class Myfirstmod implements ModInitializer {
+public class MyFirstMod implements ModInitializer {
 	public static final String MOD_ID = "my-first-mod";
 
 	// This logger is used to write text to the console and the log file.
@@ -19,6 +21,8 @@ public class Myfirstmod implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
+        ModItems.init();
+        ModItemGroups.init();
 		LOGGER.info("Hello Fabric world!");
 	}
 }

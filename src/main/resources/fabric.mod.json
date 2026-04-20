@@ -16,13 +16,13 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"org.yumeka.Myfirstmod"
+			"org.yumeka.MyFirstMod"
 		],
 		"client": [
-			"org.yumeka.MyfirstmodClient"
+			"org.yumeka.MyFirstModClient"
 		],
 		"fabric-datagen": [
-			"org.yumeka.MyfirstmodDataGenerator"
+			"org.yumeka.MyFirstModDataGenerator"
 		]
 	},
 	"mixins": [
