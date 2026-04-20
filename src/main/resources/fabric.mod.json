@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "my-first-mod",
+	"version": "${version}",
+	"name": "my-first-mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/my-first-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.yumeka.Myfirstmod"
+		],
+		"client": [
+			"org.yumeka.MyfirstmodClient"
+		],
+		"fabric-datagen": [
+			"org.yumeka.MyfirstmodDataGenerator"
+		]
+	},
+	"mixins": [
+		"my-first-mod.mixins.json",
+		{
+			"config": "my-first-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
